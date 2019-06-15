@@ -1,5 +1,7 @@
 #### 系统概述
-* [系统模块](https://github.com/bytes1024/hound/wiki/%E7%B3%BB%E7%BB%9F%E6%A8%A1%E5%9D%97)
-#### 插件
-* [定义插件](https://github.com/bytes1024/hound/wiki/%E5%A6%82%E4%BD%95%E5%AE%9E%E7%8E%B0%E4%B8%80%E4%B8%AA%E6%8F%92%E4%BB%B6)
-* [插件加载](https://github.com/bytes1024/hound/wiki/%E6%8F%92%E4%BB%B6%E5%8A%A0%E8%BD%BD%E6%96%B9%E5%BC%8F)
+* hound 定义是一个分布式的链路追踪系统，其功能规划实现链路追踪，异常定位告警,性能分析等功能，其实现原理是基于java agent 探针修改字节码（如果使用过spring 里面的aop就不难理解他的工作原理），无可争议的性能肯定是有所降低
+
+* 根据上面可以知道了 hound 无非是拦截器的操作，而这些拦截器需要定义拦截不同的类，不同的方法等，从而定义出来插件的概念，及每个插件关心自己本身需要实现的内容
+
+#### [开发指南](https://github.com/bytes1024/hound/wiki/%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
+#### 使用指南 
