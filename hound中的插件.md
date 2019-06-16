@@ -5,6 +5,14 @@
      * hound-transfers-define
 
 * 增强类型插件
+  * 定义插件
+    * 在 `META-INF/plugins` 或者 `META-INF/services`目录下创建 `com.bytes.hound.plugins.define.PluginDefine` 文件
+    * `com.bytes.hound.plugins.define.PluginDefine` 文件类容 可以是`key=value` 或者`value`方式
+      ```
+        plugin-tomcat7x = com.bytes.hound.plugins.tomcat.Tomcat7xPlugin
+        或者
+        com.bytes.hound.plugins.tomcat.Tomcat7xPlugin 
+      ```
   * 增强目标，在下面的示例中【1】【2】标注即为增强的目标,【3】定义了如何增强目标,在hound中他是一组拦截器实现（即aop中的通知，可 [参考hound中的拦截器TODO]()）
     
      ```
